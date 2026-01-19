@@ -1,4 +1,4 @@
-📈 Stock Price Analysis & Prediction using Machine Learning
+📈 Time-Series Based Stock Price Forecasting using Machine Learning
 📌 Project Overview
 
 This project focuses on analyzing and predicting stock prices using historical market data.
